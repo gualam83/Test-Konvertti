@@ -1,0 +1,17 @@
+# Mac
+.DS_Store
+
+# Node
+node_modules/
+
+# Composer
+vendor/
+
+# Environment
+.env
+
+# Logs
+*.log
+
+# OS
+Thumbs.db

@@ -1,0 +1,156 @@
+.ki-services-wrapper {
+	max-width: 1200px;
+	margin: 0 auto;
+}
+
+.ki-services-featured {
+	position: relative;
+	z-index: 2;
+}
+
+.ki-services-slider {
+	position: relative;
+	display: flex;
+	align-items: center;
+	width: 100vw;
+	max-width: 100vw;
+	margin-left: calc(50% - 50vw);
+	margin-right: calc(50% - 50vw);
+	padding-left: 20px;
+	box-sizing: border-box;
+}
+
+.ki-services-header {
+	display: flex;
+	max-height: 50px;
+	background-color: red;
+	justify-content: center;
+	align-items: center;
+	margin-top: 10px;
+	clip-path: polygon(20% 0, 100% 0, 100% 60%, 85% 130%, 0 100%, 0 0%)
+}
+
+.ki-services-title {
+	font-size: 14px;
+	padding: 10px;
+	color: #fff;
+}
+
+.ki-services-prev,
+.ki-services-next {
+	background: #e42320;
+	color: #fff;
+	border: none;
+	width: 40px;
+	height: 40px;
+	cursor: pointer;
+	flex: 0 0 auto;
+}
+
+.ki-services-buttons {
+	padding: 40px 0 20px;
+	text-align: left;
+}
+
+.ki-services-track-wrap {
+	overflow: hidden;
+	width: 100%;
+	position: relative;
+}
+
+.ki-services-track {
+	display: flex;
+	gap: 10px;
+}
+
+.ki-services-slider .ki-services-item {
+	flex: 0 0 77%;
+}
+
+.ki-services-thumb {
+	max-height: 280px;
+	overflow: hidden;
+}
+
+.ki-services-thumb img {
+	width: 100%;
+	height: 230px;
+	object-fit: cover;
+	display: block;
+}
+
+.ki-services-featured .ki-services-link-wrap {
+	display: block;
+	background: #ffffff;
+	overflow: hidden;
+	clip-path: polygon(20% 0, 100% 0, 100% 93%, 90% 100%, 0 100%, 0 14%);
+}
+
+.ki-services-featured .ki-services-thumb {
+	height: 280px;
+	overflow: hidden;
+	position: relative;
+}
+
+.ki-services-featured .ki-services-thumb img {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transform: translate(0, -20%);
+}
+
+.ki-services-featured .ki-services-thumb img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+@media (min-width: 37.5em) {
+	.ki-services-wrapper {
+		position: relative;
+		display: flex;
+		align-items: stretch;
+		overflow: hidden;
+		padding-top: 80px;
+	}
+
+	.ki-services-featured,
+	.ki-services-slider .ki-services-item {
+		flex: 0 0 300px;
+	}
+
+	.ki-services-featured {
+		position: relative;
+		z-index: 5;
+	}
+
+	.ki-services-slider {
+		position: absolute;
+		top: 0;
+		left: 300px;
+		width: calc(100% - 300px);
+
+		margin: 0;
+		padding-left: 10px;
+		padding-top: 80px;
+		max-width: none;
+	}
+
+	.ki-services-track {
+		display: flex;
+		gap: 10px;
+	}
+
+	.ki-services-buttons {
+		position: absolute;
+		top: -15px;
+		left: 30%;
+		transform: translateX(-50%);
+		z-index: 10;
+		display: flex;
+		gap: 10px;
+	}
+}

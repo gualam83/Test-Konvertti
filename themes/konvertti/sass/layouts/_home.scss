@@ -1,0 +1,105 @@
+html {
+	scroll-behavior: smooth;
+}
+
+.home {
+	.entry-header {
+		display: flex;
+		align-items: center;
+		background-image:
+			linear-gradient(
+				rgba(0, 0, 0, 0.35),
+				rgba(0, 0, 0, 0.35)
+			),
+			url("https://konvertti.lndo.site/wp-content/uploads/2026/03/7be60b8fcf52add40320a24ed5d7070f92e42491.jpg");
+		height: 440px;
+		background-position: right;
+		background-size: cover;
+
+		h1 {
+			color: #fff;
+			font-size: 1.875rem;
+			padding: 0 45px 0 18px;
+
+			@media (min-width: 48em) {
+				font-size: 40px;
+				padding: 0 0 50px 80px;
+				max-width: 534px;
+				line-height: 45px;
+			}
+		}
+
+		@media (min-width: 48em) {
+			align-items: flex-end;
+		}
+	}
+
+	.entry-content {
+		.about-description {
+			.highlight {
+				color: $color__green__depot;
+			}
+
+			@media (min-width: 48em) {
+				max-width: 950px;
+				margin: 0 auto;
+			}
+		}
+
+		.box {
+			padding: 20px;
+			text-align: center;
+		}
+
+		.ki-clients, {
+			position: relative;
+			padding: 20px 10px;
+			z-index: 1;
+
+			h2 {
+				position: absolute;
+				top: -37px;
+				left: 50%;
+				transform: translateX(-50%);
+				background: #fff;
+				padding: 0 25px;
+				z-index: 5; /* bien arriba */
+			}
+
+			&::before {
+				content: "";
+				position: absolute;
+				inset: 0;
+				pointer-events: none;
+				z-index: 1;
+				clip-path: polygon(0 40px, 40px 0, 100% 0, 100% calc(100% - 40px), calc(100% - 40px) 100%, 0 100% );
+				outline: 3px solid #111;
+				outline-offset: -3px;
+				background:
+					linear-gradient(#111, #111) top 0 left 40px / calc(100% - 40px) 3px no-repeat,
+					linear-gradient(-45deg, transparent 45%, #111 46%, #111 54%, transparent 55%)
+					top left / 40px 40px no-repeat,
+					linear-gradient(-45deg, transparent 45%, #111 46%, #111 54%, transparent 55%)
+					bottom right / 40px 40px no-repeat;
+			}
+
+			.ki-clients-gallery {
+				display: grid;
+				grid-template-columns: repeat(3, 1fr);
+				gap: 10px;
+
+				@media (min-width: 48em) {
+					grid-template-columns: repeat(13, 1fr);
+				}
+
+				.wp-block-image {
+					width: 100% !important;
+
+					img {
+						flex: 0 !important;
+					}
+				}
+			}
+		}
+	}
+}
